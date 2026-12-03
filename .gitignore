@@ -1,12 +1,11 @@
 __pycache__/
 *.pyc
 .venv/
-.env
 .ipynb_checkpoints/
-outputs/cache/
-models/
-checkpoints/
+.DS_Store
 *.pt
 *.pth
 *.bin
-.DS_Store
+checkpoints/
+figures/
+data/aafaq/*.csv
