@@ -1,0 +1,2 @@
+seed,config,labels,BLEU,chrF,ROUGE_L,form_%,time_%,purpose_%,combined_%,value_%,minutes
+13,none,question_only,100.00000000000004,100.0,100.0,84.5,100.0,100.0,84.5,100.0,5.822717622915904
