@@ -1,0 +1,89 @@
+head,label,f1,test_n,train_n
+QuestionParticle,أعرب,1.0,10.0,80
+QuestionParticle,أنى,0.0,2.0,6
+QuestionParticle,أي,1.0,11.0,89
+QuestionParticle,أيان,1.0,1.0,9
+QuestionParticle,أين,0.9473684210526315,27.0,135
+QuestionParticle,إلام,1.0,21.0,84
+QuestionParticle,اجمع,0.0,1.0,0
+QuestionParticle,احسب,1.0,10.0,95
+QuestionParticle,اذكر,0.9230769230769231,2.0,40
+QuestionParticle,استكشف,0.0,1.0,0
+QuestionParticle,استنتج,1.0,2.0,22
+QuestionParticle,اشرح,0.972972972972973,12.0,108
+QuestionParticle,اعرب,1.0,4.0,34
+QuestionParticle,اعط,0.8,2.0,5
+QuestionParticle,اقترح,1.0,11.0,70
+QuestionParticle,الهمزة,0.9655172413793104,5.0,44
+QuestionParticle,بم,1.0,16.0,164
+QuestionParticle,حدد,1.0,1.0,4
+QuestionParticle,رتب,0.9850746268656716,11.0,84
+QuestionParticle,ضمني,1.0,5.0,44
+QuestionParticle,عدد,0.9850746268656716,11.0,86
+QuestionParticle,عرف,1.0,5.0,36
+QuestionParticle,علام,1.0,13.0,133
+QuestionParticle,علل,1.0,8.0,63
+QuestionParticle,عم,1.0,6.0,96
+QuestionParticle,فيم,1.0,21.0,176
+QuestionParticle,قارن,1.0,2.0,18
+QuestionParticle,كم,1.0,27.0,146
+QuestionParticle,كيف,0.9696969696969697,32.0,265
+QuestionParticle,لم,1.0,11.0,84
+QuestionParticle,لماذا,1.0,64.0,518
+QuestionParticle,ما,1.0,57.0,461
+QuestionParticle,ماذا,0.9444444444444444,19.0,186
+QuestionParticle,متى,1.0,23.0,171
+QuestionParticle,مم,1.0,15.0,86
+QuestionParticle,من,0.9777777777777777,23.0,170
+QuestionParticle,ميز,1.0,9.0,71
+QuestionParticle,هل,0.9863013698630136,12.0,81
+QuestionParticle,وضح,1.0,1.0,17
+QuestionParticleType,أداة استفهام,1.0,406.0,3104
+QuestionParticleType,ضمني,1.0,5.0,44
+QuestionParticleType,فعل أمر,1.0,103.0,852
+QuestionType,غير واقعي,0.9064486830154405,184.0,1361
+QuestionType,واقعي,0.9480584972264247,330.0,2639
+List,False,0.9804063860667634,461.0,3587
+List,True,0.8353658536585366,53.0,413
+AnswerType,تاريخ,0.9047619047619048,20.0,136
+AnswerType,حال,0.7272727272727273,18.0,151
+AnswerType,رقم,0.8235294117647058,47.0,300
+AnswerType,سبب,0.9919354838709677,82.0,663
+AnswerType,ظرف زمان,1.0,1.0,25
+AnswerType,عاقل,0.8809523809523809,14.0,130
+AnswerType,كمية,0.5,6.0,17
+AnswerType,كيان,0.676056338028169,21.0,159
+AnswerType,مكان,0.9529411764705882,27.0,144
+AnswerType,نعم/لا,1.0,22.0,168
+AnswerType,وصف,0.94702419882276,256.0,2107
+Intent,إعراب,1.0,4.0,34
+Intent,اختيار,0.9714285714285714,18.0,124
+Intent,استدلال,1.0,2.0,19
+Intent,اقتراح,0.8770491803278688,39.0,256
+Intent,تخطيط,1.0,20.0,80
+Intent,ترتيب,1.0,2.0,26
+Intent,تعريف,0.8484848484848485,10.0,95
+Intent,تفسير,0.9939393939393939,82.0,663
+Intent,تنبؤ,0.6666666666666666,2.0,5
+Intent,حساب,1.0,10.0,96
+Intent,رأي,0.9666666666666667,30.0,287
+Intent,شرح,0.903010033444816,51.0,466
+Intent,معلوماتي,0.9678362573099415,229.0,1703
+Intent,مقارنة,1.0,15.0,146
+CognitiveLevel,تحليل,0.8291517323775388,134.0,1030
+CognitiveLevel,تركيب,1.0,11.0,68
+CognitiveLevel,تطبيق,0.7604562737642585,44.0,328
+CognitiveLevel,تقييم,0.8571428571428571,11.0,106
+CognitiveLevel,فهم,0.7198443579766537,93.0,859
+CognitiveLevel,معرفة,0.9130434782608695,221.0,1609
+Subjectivity,ذاتي,0.9399141630901288,79.0,642
+Subjectivity,موضوعي,0.9893048128342246,435.0,3358
+TemporalContext,حاضر,0.8416912487708947,164.0,1185
+TemporalContext,غير متعلق بالوقت,0.8901960784313725,260.0,2199
+TemporalContext,ماضي,0.9030927835051547,80.0,565
+TemporalContext,مستقبل,0.8780487804878049,7.0,35
+TemporalContext,وقت محدد,0.0,3.0,16
+PurposeContext,اتخاذ القرارات,0.5454545454545454,10.0,42
+PurposeContext,التفاعل الاجتماعي,0.9781021897810219,68.0,515
+PurposeContext,جمع المعلومات,0.9822380106571936,376.0,2982
+PurposeContext,حل المشكلات,0.9336870026525199,60.0,461

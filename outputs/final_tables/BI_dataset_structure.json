@@ -1,0 +1,29 @@
+{
+ "question_templates": 123,
+ "answer_templates": 6,
+ "q_to_single_answer_template_%": 100.0,
+ "departments": 10,
+ "metrics": 10,
+ "answer_forms": {
+  "short_explanatory_sentence": 352,
+  "numeric_value_with_unit": 303,
+  "reasoned_explanation": 159,
+  "yes_no_with_brief_rationale": 158,
+  "quantity_with_unit": 28
+ },
+ "purpose": {
+  "decision_support": 669,
+  "reporting": 331
+ },
+ "temporal": {
+  "present": 262,
+  "specific_time": 261,
+  "future": 242,
+  "past": 235
+ },
+ "risk": {
+  "مرتفع": 349,
+  "متوسط": 339,
+  "منخفض": 312
+ }
+}

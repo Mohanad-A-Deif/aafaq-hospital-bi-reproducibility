@@ -1,0 +1,19 @@
+dim,label,BI_%,AAFAQ_train_%
+AnswerType,وصف,35.199999999999996,52.675000000000004
+AnswerType,رقم,30.3,7.5
+AnswerType,سبب,15.9,16.575
+AnswerType,نعم/لا,15.8,4.2
+AnswerType,كمية,2.8000000000000003,0.42500000000000004
+Intent,تخطيط,33.800000000000004,2.0
+Intent,معلوماتي,33.1,42.575
+Intent,اقتراح,33.1,6.4
+CognitiveLevel,تقييم,33.800000000000004,2.65
+CognitiveLevel,فهم,33.1,21.475
+CognitiveLevel,تحليل,33.1,25.75
+TemporalContext,حاضر,26.200000000000003,29.625
+TemporalContext,وقت محدد,26.1,0.4
+TemporalContext,مستقبل,24.2,0.8750000000000001
+TemporalContext,ماضي,23.5,14.124999999999998
+PurposeContext,اتخاذ القرارات,33.800000000000004,1.05
+PurposeContext,جمع المعلومات,33.1,74.55000000000001
+PurposeContext,حل المشكلات,33.1,11.525
