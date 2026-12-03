@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "AAFAQ-Compatible Hospital BI Case Study Reproducibility Package"
-message: "If you use this code or synthetic Hospital BI evaluation set, please cite the associated manuscript."
+title: "Taxonomy-Guided Arabic QA: AAFAQ Classification, Controlled Generation and a Synthetic Hospital BI Case Study (code, outputs and data)"
+message: "If you use this repository, please cite the associated paper and the AAFAQ benchmark."
 type: software
 authors:
   - family-names: "Deifallah"
@@ -13,5 +13,13 @@ authors:
     given-names: "Amel Ibrahim"
   - family-names: "Elhoseny"
     given-names: "Mohamed"
+repository-code: "https://github.com/Mohanad-A-Deif/aafaq-hospital-bi-reproducibility"
 license: MIT
-version: 1.0.0
+version: 2.0.0
+date-released: "2026-12-03"
+keywords:
+  - Arabic question answering
+  - AAFAQ
+  - multi-task classification
+  - controlled generation
+  - hospital business intelligence

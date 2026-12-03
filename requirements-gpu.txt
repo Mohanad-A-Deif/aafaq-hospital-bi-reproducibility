@@ -1,0 +1,4 @@
+-r requirements.txt
+transformers>=4.40
+sentencepiece>=0.2
+bert-score>=0.3.13
