@@ -2,7 +2,7 @@
 
 Code, data splits, item-level model outputs and the synthetic hospital business intelligence (BI) question set for the paper
 
-> **Taxonomy-Guided Arabic Question Answering: Multi-Task Classification and an Evaluation of Controlled Generation on the AAFAQ Benchmark and a Synthetic Hospital Business Intelligence Case Study**
+> **Taxonomy-Guided Arabic Question Answering: Multi-Task Classification on AAFAQ and Controlled Generation for Hospital Business Intelligence**
 > M. A. Deif, M. A. Hafez, N. Metawa, A. I. Al Ali, M. Elhoseny.
 
 The repository covers three parts of the study:
